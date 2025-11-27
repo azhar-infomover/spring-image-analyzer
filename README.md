@@ -1,6 +1,7 @@
 
 # 📸 Screenshot Processing API
 
+
 A **Spring Boot** backend that receives screenshots from a Rust client, processes them using **Pixtral** and **LangChain4j** for AI-driven classification and data extraction, stores the results in **MongoDB**, enables streaming of processed images, and generates detailed activity reports.
 
 ---
